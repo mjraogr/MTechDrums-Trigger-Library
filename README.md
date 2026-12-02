@@ -93,6 +93,24 @@ Contributions, suggestions, bug reports, and educational experiments are welcome
 
 The goal is to encourage collaboration among electronic drum enthusiasts, Arduino developers, musicians, and instrument builders.
 
+## About the Creator
+
+**Mauricio Rosa | Mauricio Curimba**  
+*Founder of MTechDrums — Musician, Percussionist, Electronic Drum Designer & Software Developer*
+
+Mauricio Curimba is a Brazilian musician, drummer, percussionist, instrument builder, and independent developer dedicated to combining musical expression with electronic technology.
+
+Through **MTechDrums**, he develops electronic percussion instruments, trigger systems, MIDI controllers, and software tools designed for musicians, makers, and electronic drumming enthusiasts.
+
+His work includes the **MTech I.O**, **MTechTools**, and **XCORE** projects, exploring new possibilities in electronic percussion, sensor technology, and expressive musical performance.
+
+The MTechDrums Trigger Library reflects his commitment to sharing knowledge, supporting independent innovation, and making electronic percussion technology more accessible to the maker community.
+
+**Website:** https://mtechdrums.com.br  
+**GitHub:** https://github.com/mjraogr
+
+*Engineering technology. Inspiring rhythm.*
+
 ## License
 
 This project is licensed under the **MIT License**. See the `LICENSE` file for details.
